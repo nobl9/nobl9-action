@@ -254,51 +254,41 @@
         }
       }
     },
-    "hadolint@2.14.0": {
-      "last_modified": "2026-08-27T07:16:00Z",
-      "resolved": "github:NixOS/nixpkgs/c27cdad491a991b11ed731760aa2ef8db0cb0410#hadolint",
+    "hadolint@2.15.1": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#hadolint",
       "source": "devbox-search",
-      "version": "2.14.0",
+      "version": "2.15.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qjfbsqjxfghz1zm8bbly0v77kr9f9824-hadolint-2.14.0",
+              "path": "/nix/store/dfynnlphxksq5m5fxz43lyb4wy1qsxdy-hadolint-2.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/qjfbsqjxfghz1zm8bbly0v77kr9f9824-hadolint-2.14.0"
+          "store_path": "/nix/store/dfynnlphxksq5m5fxz43lyb4wy1qsxdy-hadolint-2.15.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/kr74qr2963n234jpkdyipwhc93hip54c-hadolint-2.14.0",
+              "path": "/nix/store/rkv7dvpyn9p0fjvp8gc36ybcg8g8i7cl-hadolint-2.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/kr74qr2963n234jpkdyipwhc93hip54c-hadolint-2.14.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/yhsx11swls4qs6pxcvvhccjxa1p7zvyl-hadolint-2.14.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/yhsx11swls4qs6pxcvvhccjxa1p7zvyl-hadolint-2.14.0"
+          "store_path": "/nix/store/rkv7dvpyn9p0fjvp8gc36ybcg8g8i7cl-hadolint-2.15.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/hr29cxcq33djfdl8qkgzx5wvsmypd4b0-hadolint-2.14.0",
+              "path": "/nix/store/xpcmq1ivvmvf6y06ignl7hpsqa1acl1k-hadolint-2.15.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/hr29cxcq33djfdl8qkgzx5wvsmypd4b0-hadolint-2.14.0"
+          "store_path": "/nix/store/xpcmq1ivvmvf6y06ignl7hpsqa1acl1k-hadolint-2.15.1"
         }
       }
     },
