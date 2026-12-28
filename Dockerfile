@@ -1,6 +1,6 @@
 FROM docker.io/nobl9/sloctl:0.32.0 AS sloctl
 
-FROM docker.io/library/alpine:3.24.4
+FROM docker.io/library/alpine:3.25.1
 
 RUN apk add --no-cache bash ca-certificates
 
